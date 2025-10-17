@@ -1,0 +1,58 @@
+/* Custom styles for the WB Power project */
+
+/* Hero section background and layout */
+.hero-banner {
+  position: relative;
+  min-height: 70vh;
+  background-image: url('/src/assets/images/banner1.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Dark overlay over hero background */
+.hero-banner .overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* Headline enhancements */
+.hero-banner h1 {
+  position: relative; /* ensure above overlay */
+  z-index: 1;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Accent color for highlighted words */
+.highlight {
+  color: #00bcd4;
+}
+
+/* Navbar styles when over hero */
+.navbar.navbar-dark {
+  background: transparent;
+}
+.navbar .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #ffffff;
+}
+
+/* Dropdown menu contrast on dark hero */
+.navbar .dropdown-menu {
+  background-color: rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.navbar .dropdown-item {
+  color: #fff;
+}
+.navbar .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
